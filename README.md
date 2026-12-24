@@ -32,6 +32,6 @@ I am 𝐃𝐡𝐚𝐫𝐦𝐞𝐬𝐡 𝐌𝐚𝐡𝐞𝐫𝐚, a dedicated 𝐅
 
 Your domain not on the list? No worries— I thrive on adaptability and welcome new challenges with enthusiasm!
 
-Feel free to get in touch with me at er.dharmeshmahera@gmail.com or reach me out on Linked in [LinkedIn - Dharmesh Mahera](https://www.linkedin.com/in/dharmesh-mahera-0707351a3//)
+Feel free to get in touch with me at er.dharmeshmahera@gmail.com or reach me out on Linked in [LinkedIn - Dharmesh Mahera](https://www.linkedin.com/in/dharmesh-mahera-0707351a3/)
 
 Thank you for your interest.
